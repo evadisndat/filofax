@@ -6,5 +6,5 @@ export interface CompanyInfo {
   email: string;
   address: string;
   website: string;
-  //keyContacts: 
+  keyContacts: IndividualInfo[];
 }
